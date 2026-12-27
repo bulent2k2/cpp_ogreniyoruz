@@ -75,7 +75,7 @@ yeni dersin `Önceki` bağlantısını) güncellemek zorunludur.
 - `kitapcik/` — **Giriş kitapçığı** (*Programlamaya ve Algoritmalara Keyifli
   Bir Başlangıç*): `bolumler/*.html` bölüm metinleri, `ortak.css` ekran
   biçemi, `epub.css` e-kitap biçemi, `yap.py` (html), `pdf.mjs` (pdf),
-  `epub.py` (epub), `kapak.mjs` (kapak resmi -> `kitap/kapak.png`), `kod/` 24 örnek program,
+  `epub.py` (epub), `kapak.mjs` (kapak resmi -> `kitap/kapak.png`), `kod/` 25 örnek program,
   `yazitipi/` PDF ve kapak için yerel yazı tipleri (woff2, OFL; `indir.py` ile
   yenilenir), `geri_al.py` (yayımlanmış sayfayı kaynakla karşılaştırır; iki
   kitapçık için de), `kopyala.js` (kod bloklarındaki &ldquo;Hepsini seç&rdquo;

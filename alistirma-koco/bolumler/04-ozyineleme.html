@@ -172,7 +172,7 @@ derinlik 5: formül 3072 çizilen 3072</code></pre>
 </section>
 <section class="soru" id="KIV-2-K1">
 <h3><span class="basamak kesif">Keşif</span><span class="soru-no">KIV-2-K1</span> Ejderha eğrisi <span class="sure">~2 saat</span></h3>
-<p>Kendi fraktalınız. Ejderha eğrisi: <code>ejderha(boy, derinlik, yön)</code>; derinlik 0'da düz çizgi; yoksa önce <code>ejderha(boy, derinlik − 1, 1)</code>, <code>yön × 90</code> derece dön, sonra <code>ejderha(boy, derinlik − 1, −1)</code>. (Dönüş <code>sağ(yön * 90)</code>; yön 1 ya da −1.) Derinlik 10'da kaç çizgi? Sayın, yazdırın; sonra renkleri derinliğe bağlayın. İnternette &ldquo;dragon curve&rdquo; diye aratıp sizinkiyle karşılaştırın.</p>
+<p>Kendi fraktalınız. Bir kâğıt şeridini hep aynı yöne ikiye katlayıp açtığınızda kıvrımlar bu eğriyi çizer; katlama sayısı derinlik olur. Ejderha eğrisi: <code>ejderha(boy, derinlik, yön)</code>; derinlik 0'da düz çizgi; yoksa önce <code>ejderha(boy, derinlik − 1, 1)</code>, <code>yön × 90</code> derece dön, sonra <code>ejderha(boy, derinlik − 1, −1)</code>. (Dönüş <code>sağ(yön * 90)</code>; yön 1 ya da −1.) Derinlik 10'da kaç çizgi? Sayın, yazdırın; sonra renkleri derinliğe bağlayın. İnternette &ldquo;dragon curve&rdquo; diye aratıp sizinkiyle karşılaştırın.</p>
 <div class="ipucu">
 <details><summary>Düşünce</summary><p>Ejderha: sol kıvrımlı yarı, dönüş, sağ kıvrımlı yarı.</p></details>
 <details><summary>Yaklaşım</summary><p><code>ejderha(boy, derinlik - 1, 1); sağ(yön * 90); ejderha(boy, derinlik - 1, -1)</code>; çizgi sayısı 2¹⁰. Renk için <code>kalemRenginiKur</code>'u derinliğe bağlayın.</p></details>

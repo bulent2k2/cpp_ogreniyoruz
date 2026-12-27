@@ -11,7 +11,7 @@ Kitapçığı okumak ve basmak için seçenekler
 
 **Çevirim içi okuyun.** Bağlantılar hemen altta. Bir sonraki bölümde.
 
-**PDF (80 sayfa, A4'e basmaya hazır):**
+**PDF (81 sayfa, A4'e basmaya hazır):**
 [kitap/Programlamaya-ve-Algoritmalara-Keyifli-Bir-Baslangic.pdf](https://raw.githubusercontent.com/bulent2k2/cpp_ogreniyoruz/main/kitap/Programlamaya-ve-Algoritmalara-Keyifli-Bir-Baslangic.pdf)
 
 **EPUB (telefon, tablet, e-kitap okuyucu):**

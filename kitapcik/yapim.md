@@ -29,7 +29,7 @@ kapak zaten var.
 Örnek programlar
 --
 
-`kod/` dizinindeki **24 programın hepsi derlenip çalıştırıldı**; kitapçıktaki
+`kod/` dizinindeki **25 programın hepsi derlenip çalıştırıldı**; kitapçıktaki
 çıktılar gerçek çıktılardır. Hepsini bir kerede sınamak için:
 
 ```bash

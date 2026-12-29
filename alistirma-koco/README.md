@@ -25,11 +25,11 @@ Bölümler
 |---|---|---|---|
 | Hazırlık | [iKojo'da, hiçbir şey yüklemeden](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/00-hazirlik.html) ([kaynak](bolumler/00-hazirlik.html)) | 1 | 5 |
 | I | [Kaplumbağayla İlk Adımlar](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/01-ilk-adimlar.html) ([kaynak](bolumler/01-ilk-adimlar.html)) | 4 | 19 |
-| II | [Veriyi Düzenlemek](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/02-veri.html) ([kaynak](bolumler/02-veri.html)) | 4 | 19 |
-| III | [Soyutlama Sanatı](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/03-soyutlama.html) ([kaynak](bolumler/03-soyutlama.html)) | 4 | 18 |
-| IV | [Özyineleme ve Fraktallar](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/04-ozyineleme.html) ([kaynak](bolumler/04-ozyineleme.html)) | 4 | 18 |
-| V | [Çizgeler ve Gezintiler](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/05-cizgeler.html) ([kaynak](bolumler/05-cizgeler.html)) | 4 | 18 |
-| VI | [Dinamik Programlama](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/06-dp.html) ([kaynak](bolumler/06-dp.html)) | 4 | 19 |
+| II | [Veriyi Düzenlemek](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/02-veri.html) ([kaynak](bolumler/02-veri.html)) | 5 | 21 |
+| III | [Soyutlama Sanatı](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/03-soyutlama.html) ([kaynak](bolumler/03-soyutlama.html)) | 5 | 20 |
+| IV | [Özyineleme ve Fraktallar](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/04-ozyineleme.html) ([kaynak](bolumler/04-ozyineleme.html)) | 5 | 20 |
+| V | [Çizgeler ve Gezintiler](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/05-cizgeler.html) ([kaynak](bolumler/05-cizgeler.html)) | 5 | 20 |
+| VI | [Dinamik Programlama](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/06-dp.html) ([kaynak](bolumler/06-dp.html)) | 5 | 21 |
 
 Bağlantısı olan herkes sayfaları açabilir; aynı sayfalar GitHub Pages aynasında:
 [bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/](https://bulent2k2.github.io/cpp_ogreniyoruz/alistirma-koco/00-hazirlik.html).

@@ -75,13 +75,15 @@ yeni dersin `Önceki` bağlantısını) güncellemek zorunludur.
 - `kitapcik/` — **Giriş kitapçığı** (*Programlamaya ve Algoritmalara Keyifli
   Bir Başlangıç*): `bolumler/*.html` bölüm metinleri, `ortak.css` ekran
   biçemi, `epub.css` e-kitap biçemi, `yap.py` (html), `pdf.mjs` (pdf),
-  `epub.py` (epub), `kapak.mjs` (kapak resmi -> `kitap/kapak.png`), `kod/` 24 örnek program,
+  `epub.py` (epub), `kapak.mjs` (kapak resmi -> `kitap/kapak.png`), `kod/` 25 örnek program,
   `yazitipi/` PDF ve kapak için yerel yazı tipleri (woff2, OFL; `indir.py` ile
   yenilenir), `geri_al.py` (yayımlanmış sayfayı kaynakla karşılaştırır; iki
   kitapçık için de), `kopyala.js` (kod bloklarındaki &ldquo;Hepsini seç&rdquo;
   düğmesi; iki kitapçıkta da kullanılıyor, baskıda gizli. Çıktı/uçbirim
   blokları `<figure class="kod kopyalanmaz">` ile işaretlenir ve düğme
   almaz; yeni çıktı bloğu yazarken sınıfı koyun).
+  `yap.py` her yayım sayfasına `claude:search` arama açıklamasını kendisi
+  yazar (`BOLUMLER`'deki tanıtım cümlesinden; öteki üç eserde de öyle).
   Yapım adımları, araçlar ve bu yardımcıların anlatımı `yapim.md`'de;
   `README.md` yalnızca okuyucuya hitap eder.
   Üretilen `cikti/` dizini `.gitignore`'dadır.
@@ -122,7 +124,7 @@ yeni dersin `Önceki` bağlantısını) güncellemek zorunludur.
   (`dizin.html` + `dizin-veri.js`, 300 girdi) ve inceleme raporu
   (`inceleme.html`). Dosyalar yayımlanan sayfaların kaynağıdır
   (`<title>` ve `<style>` ile başlar; `<html>`/`<body>` sarmalayıcısı
-  yoktur); `yap.py` tam HTML'i `cikti/`'ye yazar, yayım adresleri
+  yoktur; ikinci satır elle yazılmış `claude:search` arama açıklamasıdır); `yap.py` tam HTML'i `cikti/`'ye yazar, yayım adresleri
   `baglantilar.txt`'de (iki sütun: claude.ai sayfası ve GitHub Pages
   aynası). `ayna.py` (`make -C kitaplik ayna`) dört eserin bölümlerini ve bu
   sayfaları tam HTML olarak kök `docs/`'a yazar; bkz. aşağıda.

@@ -23,7 +23,8 @@ def sar(kaynak: str) -> str:
     baslik = re.search(r"<title>(.*?)</title>", kaynak, re.S)
     ad = baslik.group(1).strip() if baslik else "Keyifli Kitaplık"
     govde = re.sub(r"<title>.*?</title>\s*", "", kaynak, count=1, flags=re.S)
-    govde = re.sub(r'<meta name="claude:[^"]*"[^>]*>\s*', "", govde, count=1)
+    # claude: etiketleri (arama açıklaması, kenar boşluğu) yalnız yayımlanan sayfa için
+    govde = re.sub(r'<meta name="claude:[^"]*"[^>]*>\s*', "", govde)
     return (
         '<!doctype html>\n<html lang="tr">\n<head>\n'
         '<meta charset="utf-8">\n'

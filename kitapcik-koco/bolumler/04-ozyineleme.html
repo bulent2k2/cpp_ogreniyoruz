@@ -274,6 +274,61 @@ taşı(<span class="n">3</span>, <span class="n">1</span>, <span class="n">3</sp
       beklemiyor.
     </p>
 
+    <h3>Üstel büyümeyi hissetmek: kâğıdı katlamak</h3>
+
+    <p>
+      <code>2ⁿ</code>'i hissetmenin daha hafif bir yolu bir kâğıt. Kalınlığı
+      0,1 mm olan bir kâğıdı ikiye katlayın: 0,2 mm. Bir daha: 0,4 mm. Her
+      katlamada kalınlık iki katına çıkıyor. Derste şunu merak edip
+      hesaplamıştık: Everest'e, Ay'a, Güneş'e, hatta Evren'in ucuna varmak için
+      kâğıdı kaç kere katlamak gerekir? Özyineleme tam bu iş için: taban
+      &ldquo;kalınlık hedefe yetti&rdquo;, adım &ldquo;bir kat daha&rdquo;.
+    </p>
+
+    <figure class="kod">
+      <figcaption><span class="nokta"></span><span class="ad">katla.kojo</span><span class="etiket">kaç kat?</span></figcaption>
+      <pre><code><span class="a">tanım</span> katSayısı(kalınlık: <span class="t">Kesir</span>, uzaklık: <span class="t">Kesir</span>, kat: <span class="t">Sayı</span>): <span class="t">Sayı</span> =
+  <span class="a">eğer</span> (kalınlık &gt;= uzaklık) kat                      <span class="y">// TABAN: yetti</span>
+  <span class="a">yoksa</span> katSayısı(kalınlık * <span class="n">2</span>, uzaklık, kat + <span class="n">1</span>)     <span class="y">// ADIM: bir kat daha</span>
+
+<span class="a">dez</span> kalınlık0 = <span class="n">0.1e-3</span>        <span class="y">// kâğıt: 0,1 mm (metre)</span>
+<span class="a">dez</span> ışıkYılı = <span class="n">9.4607e15</span>      <span class="y">// metre</span>
+
+<span class="a">dez</span> hedefler = <span class="t">Dizin</span>(
+  (<span class="s">"Everest"</span>, <span class="n">8849.0</span>),
+  (<span class="s">"Ay"</span>, <span class="n">384400e3</span>),
+  (<span class="s">"Güneş"</span>, <span class="n">149.6e9</span>),
+  (<span class="s">"Proksima Sentauri"</span>, <span class="n">4.25</span> * ışıkYılı),
+  (<span class="s">"Andromeda"</span>, <span class="n">2.5e6</span> * ışıkYılı),
+  (<span class="s">"Evren'in ucu"</span>, <span class="n">46.5e9</span> * ışıkYılı)
+)
+
+hedefler.herbiriİçin { <span class="a">durum</span> (ad, uzaklık) =&gt;
+  satıryaz(<span class="s">s"$ad: ${katSayısı(kalınlık0, uzaklık, 0)} kat"</span>)
+}</code></pre>
+    </figure>
+
+    <figure class="kod kopyalanmaz dar">
+      <figcaption><span class="nokta"></span><span class="ad">çıktı</span></figcaption>
+      <pre><code>Everest: 27 kat
+Ay: 42 kat
+Güneş: 51 kat
+Proksima Sentauri: 69 kat
+Andromeda: 88 kat
+Evren'in ucu: 102 kat</code></pre>
+    </figure>
+
+    <p>
+      Evren'in ucuna <strong>yüz iki</strong> katlamada varılıyor. Hanoi'de her
+      disk işi ikiye katlıyordu ve 64 disk 584 milyar yıl sürüyordu; aynı büyüme
+      burada bizim lehimize: kalınlık üstel arttığı için katlama sayısı hedefin
+      uzaklığıyla çok yavaş artıyor, hedef bir milyon kere daha uzaksa yalnızca
+      yirmi katlama daha gerekiyor. Üstel büyümenin tersi logaritma.
+      Bir de not: bir kâğıt şeridini hep aynı yöne katlayıp açarsanız
+      kıvrımların oluşturduğu eğri, bölümün alıştırmalarındaki
+      <strong>ejderha eğrisi</strong>.
+    </p>
+
     <h3>Dizinlerde özyineleme <span class="yol yavas">yavaş yol</span></h3>
 
     <p>

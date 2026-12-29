@@ -545,11 +545,11 @@ geç: 4 çözüm, 55987 çağrı</code></pre>
   <div class="ray">IV.6</div>
   <div class="govde">
     <h2>Karmaşıklık ve budama</h2>
-    <p>Kaba kural: saniyede 10⁸ işlem. Önce kitapçığın tablosunu kendiniz üretin; sonra ızgarada Hamilton patikaları: budamasız, kitapçığın budamasıyla, kendi budamanızla. Keşif, CSES'in meşhur Izgara yolları sorusu.</p>
-    <p class="merdiven"><span class="basamak isinma">1</span> <span class="basamak alistirma">2</span> <span class="basamak zor">1</span> <span class="basamak kesif">1</span></p>
+    <p>Kaba kural: saniyede 10⁸ işlem. Önce kitapçığın tablosunu kendiniz üretin; sonra ızgarada Hamilton patikaları: budamasız, kitapçığın budamasıyla, kendi budamanızla. İki Keşif var: CSES'in meşhur Izgara yolları sorusu ve kâğıt katlama.</p>
+    <p class="merdiven"><span class="basamak isinma">1</span> <span class="basamak alistirma">2</span> <span class="basamak zor">1</span> <span class="basamak kesif">2</span></p>
     <div class="kutu puf">
       <span class="basi">Yanıt yerine</span>
-      <p><a href="https://claude.ai/code/artifact/baab8280-db12-4152-8fba-702522ffdeff#ne-kadar-surer-karmasiklik">kitapçık IV.5: Karmaşıklık</a> <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/ileri/dersler/d20260109.md">algoritma ders 13: Hamilton patikaları</a> <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/ileri/dersler/d20260116.md">algoritma ders 14: arama uzayını budamak</a></p>
+      <p><a href="https://claude.ai/code/artifact/baab8280-db12-4152-8fba-702522ffdeff#ne-kadar-surer-karmasiklik">kitapçık IV.5: Karmaşıklık</a> <a href="https://claude.ai/code/artifact/baab8280-db12-4152-8fba-702522ffdeff#ustel-buyumeyi-hissetmek-kagidi-katlamak">kitapçık IV.5: Üstel büyümeyi hissetmek</a> <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/ileri/ders15.md">C++ ders 15: kâğıt katlama</a> <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/ileri/dersler/d20260109.md">algoritma ders 13: Hamilton patikaları</a> <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/ileri/dersler/d20260116.md">algoritma ders 14: arama uzayını budamak</a></p>
     </div>
 
 <section class="soru" id="IV-6-I1">
@@ -626,6 +626,16 @@ sizinki: 104 patika, 7959 çağrı</code></pre>
 <pre><code>uyan patika: 201</code></pre>
 </figure>
 <p class="dizin">Dizin: <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/alistirma/kod/IV-6-K1"><code>alistirma/kod/IV-6-K1/</code></a></p>
+</section>
+<section class="soru" id="IV-6-K2">
+<h3><span class="basamak kesif">Keşif</span><span class="soru-no">IV-6-K2</span> Kâğıdı kaç kere katlamalı? <span class="sure">~1 saat</span></h3>
+<p>Kitapçıktaki katlama programı 0,1 mm'lik kâğıtla altı hedef için sayıyor. Siz onu kendinize mal edin: (1) Kalınlığı <code>cin</code>'den okuyun; 0,05 mm olsa Ay için kaç katlama değişir? Önce kâğıtta <code>log₂</code> ile bulun, sonra programa sorun. (2) Hedeflere kendi bulduğunuz uzaklıkları ekleyin: Mars'a en yakın geçiş, Plüton, Samanyolu'nun çapı. (3) Döngüsüz bir sürüm yazın, <code>log2</code> ile; iki sürüm her hedefte aynı yanıtı versin, <code>assert</code> ile sınayın. Uzaklık tam kalınlığın <code>2ⁿ</code> katıysa hangisi şaşırır? (4) Gerçek kâğıt yedi sekiz kereden fazla katlanmaz. Neden? Her katlamada hem kalınlık hem boy değişiyor; ikisini birlikte hesaplayın.</p>
+<div class="ipucu">
+<details><summary>Düşünce</summary><p><em>n</em> katlamadan sonra kalınlık <code>kalinlik0 × 2ⁿ</code>; aranan en küçük <em>n</em>, bu çarpımın uzaklığı geçtiği ilk değer.</p></details>
+<details><summary>Yaklaşım</summary><p>Döngüde kalınlığı ikiyle çarpıp sayacı artırın. Döngüsüz sürümde <code>log2(uzaklik / kalinlik0)</code> yukarı yuvarlanır; sınır durumunu <code>assert</code> yakalar. Gerçek kâğıtta boy her katlamada yarıya iner.</p></details>
+<details><summary>İlk satır</summary><p><code>int kat = static_cast&lt;int&gt;(ceil(log2(uzaklik / kalinlik0)));</code></p></details>
+</div>
+<p class="dizin">Dizin: <a href="https://github.com/bulent2k2/cpp_ogreniyoruz/blob/main/alistirma/kod/IV-6-K2"><code>alistirma/kod/IV-6-K2/</code></a> &mdash; beklenen çıktı yok</p>
 </section>
   </div>
 </div>

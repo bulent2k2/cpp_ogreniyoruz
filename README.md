@@ -3,7 +3,7 @@ Fen Lisesinde C++ ve Algoritma Öğreniyoruz
 
 Dersler sırasıyla [burada](ileri/icindekiler.md).  
 
-Yeni: [Keyifli Ögrenim Kitaplığı](https://bulent2k2.github.io/cpp_ogreniyoruz)
+Yeni: [Keyifli Öğrenim Kitaplığı](https://bulent2k2.github.io/cpp_ogreniyoruz)
 --
 Başlıktaki bağlantı size kitaplığımızı tanıtıyor ve nerelerden, nasıl başlayabileceğinizi anlatıyor. Yok, hemen okumaya, öğrenmeye ve programlamaya başlamak isterseniz, şuna tıklayın: [Programlamaya ve Algoritmalara Keyifli Bir Başlangıç](kitapcik/README.md). Bu kitap, fen lisesinde iki yıla yayılan, dört dönemlik ders notlarımızdan damıtılmış, altı bölümlük bir giriş kitapçığı. Temel kavramlardan çizge algoritmalarına ve dinamik programlamaya kadar, hepsi derste birlikte yazdığımız çalışan programlarla sunuluyor. [PDF](https://raw.githubusercontent.com/bulent2k2/cpp_ogreniyoruz/main/kitap/Programlamaya-ve-Algoritmalara-Keyifli-Bir-Baslangic.pdf) (81 sayfa) ve [EPUB](https://raw.githubusercontent.com/bulent2k2/cpp_ogreniyoruz/main/kitap/Programlamaya-ve-Algoritmalara-Keyifli-Bir-Baslangic.epub) olarak indirebilir, bölüm bölüm çevrimiçi okumak için de [buraya bakabilirsiniz](kitapcik/README.md). Başlangıç noktası [kapak ve kılavuz](https://bulent2k2.github.io/cpp_ogreniyoruz/kitapcik/00-kapak.html): nasıl çalışılır, tezgâh nasıl kurulur, yanında neler var. Örnek programların hepsi `kitapcik/kod/` dizininde, derlenmeye hazır.  
 Metin [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.tr), kod MIT lisansıyla: serbestçe basın, çoğaltın, dersinizde kullanın. Ayrıntılar [LICENSE](LICENSE) dosyasında.

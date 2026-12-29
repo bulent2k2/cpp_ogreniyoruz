@@ -1,7 +1,7 @@
 Programlamaya ve Algoritmalara Keyifli Bir Başlangıç
 ====
 
-İki dönemlik ders notlarımızdan damıtılmış, altı bölümlük bir giriş kitapçığı.
+İki yıl süren, dört dönemlik ders notlarımızdan damıtılmış, altı bölümlük bir giriş kitapçığı.
 Amacı öğrencilere programlamayı anlatmak değil, kendi kendilerine
 öğrenebileceklerini &mdash; ama ikili üçlü küçük takımlarla daha hızlı yol
 alacaklarını &mdash; hissettirmek.

@@ -165,6 +165,29 @@ bir düğme görünmüyor: baskıda `ortak.css` zaten gizliyor, betik çalışt�
 e-kitap okuyucularında ise düğme hiç oluşmuyor. Kâğıtta panosu olmadığı için
 PDF'te düğme yok. Aynı düğme Koco kitapçığında da var; betik ikisi için ortak.
 
+Çevrimiçi sayfayı yayımlarken
+--
+
+`cikti/<bölüm>.html` bir sayfa parçasıdır: `<title>` ile başlar, `<html>` ve
+`<body>` sarmalayıcısı yoktur. İki şeye dikkat:
+
++ **Arama açıklaması.** Yayım aracı her sayfada `<title>`'dan hemen sonra
+  `<meta name="claude:search" ...>` etiketi istiyor: sayfa ne, içinde ne
+  yapılır, nasıl görünür; en çok 600 harf. Dört `yap.py` bunu kendisi yazar
+  (`arama_etiketi()`): eserin adı, bölümün kısa adı ve `BOLUMLER`'deki tek
+  satırlık tanıtım, ardından eserin ortak cümlesi (`ARAMA_SONU`). Bölümün
+  tanıtımını değiştirirseniz açıklama da değişir. Kitaplık'ın üç sayfasında
+  etiket kaynağın ikinci satırında elle yazılıdır.
++ **Sarmalayıcı.** Eski yayım aracı parçayı kendisi sarıyordu; yenisi tam bir
+  belge bekliyor. Yayımlarken parçanın başına
+  `<!doctype html><html><head>...</head><body>`, sonuna `</body></html>`
+  eklenir; canlı sayfanın ilk satırı örnektir. Kaynak ve `cikti/` parça olarak
+  kalır, `geri_al.py` de gövdeyi `<div class="sayfa">`'dan aldığı için
+  sarmalayıcıdan etkilenmez.
+
+GitHub Pages aynası (`docs/`) bu etiketleri taşımaz; `kitaplik/yap.py`
+`claude:` ile başlayan etiketleri ayıklar.
+
 Çevrimiçi sayfa ile kaynak ayrışırsa
 --
 

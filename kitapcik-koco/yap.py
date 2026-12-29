@@ -178,12 +178,24 @@ def resimleri_goem(metin: str) -> str:
     return RESIM_DESENI.sub(degistir, metin)
 
 
+# Yayımlanan sayfanın arama açıklaması: sayfa ne, içinde ne yapılır, nasıl görünür.
+# Yayım aracı her sayfada <title>'dan hemen sonra bu etiketi istiyor (en çok 600 harf).
+ARAMA_TURU = "kitapçığı"
+ARAMA_SONU = ("Kareli defter zeminli uzun bir okuma sayfası; kod blokları koyu terminal kartları gibi görünür, kaplumbağa çizimleri ve alıştırmalar içerir. Ders notu ya da eğitim kitabı gibi okunur.")
+
+
+def arama_etiketi(kisa: str, tanit: str) -> str:
+    metin = f"{BASLIK} {ARAMA_TURU}, {kisa}. {tanit} {ARAMA_SONU}"
+    assert len(metin) < 600, f"arama açıklaması çok uzun: {kisa}"
+    return f'<meta name="claude:search" content="{html.escape(metin, quote=True)}">'
+
+
 def artifact_yaz(baglantilar: dict[str, str]) -> None:
     """Her bölüm için tek başına yayımlanabilir dosya."""
-    for slug, _kisa, baslik, _tanit in BOLUMLER:
+    for slug, kisa, baslik, tanit in BOLUMLER:
         icerik = resimleri_goem(kur(slug, baglantilar, tam=False))
         html = (
-            f"<title>{baslik}</title>\n{FONT}\n"
+            f"<title>{baslik}</title>\n{arama_etiketi(kisa, tanit)}\n{FONT}\n"
             f"<style>\n{ORTAK}\n</style>\n"
             # Tek başına yayımlanan sayfada <html lang> bizden çıkmıyor;
             # Türkçe büyük harf (i -> İ) doğru olsun diye burada kuruyoruz.
